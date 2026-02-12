@@ -1,0 +1,42 @@
+{
+  "agent_name": "Product Recommendation Agent",
+  "agent_id": "698e4fb884da721176aebe65",
+  "description": "Conducts conversational discovery to understand customer needs, preferences, budget, and use cases, then searches product catalog to recommend the most suitable items with personalized explanations",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "message": "string",
+    "recommendations": [
+      {
+        "productName": "string",
+        "price": "string",
+        "keyFeatures": [
+          "string"
+        ],
+        "whyThisFits": "string",
+        "imageUrl": "string"
+      }
+    ],
+    "quickReplies": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "message": "Conversational response to the user",
+    "recommendations": [
+      {
+        "productName": "sample string",
+        "price": "sample string",
+        "keyFeatures": [
+          "sample string"
+        ],
+        "whyThisFits": "sample string",
+        "imageUrl": "sample string"
+      }
+    ],
+    "quickReplies": [
+      "sample string"
+    ]
+  }
+}
